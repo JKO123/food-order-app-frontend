@@ -1,0 +1,16 @@
+[
+  { "id": "bg01", "category": "burger", "name": "Classic Cheeseburger", "desc": "Beef patty, cheddar, lettuce, tomato, house sauce", "price": 8.50, "rating": 4.6, "icon": "🍔" },
+  { "id": "bg02", "category": "burger", "name": "Smoky BBQ Burger", "desc": "Beef patty, smoked bacon, BBQ glaze, crispy onions", "price": 9.75, "rating": 4.8, "icon": "🍔" },
+  { "id": "bg03", "category": "burger", "name": "Mushroom Swiss Burger", "desc": "Beef patty, sautéed mushrooms, swiss cheese, garlic aioli", "price": 9.20, "rating": 4.5, "icon": "🍔" },
+  { "id": "br01", "category": "burrito", "name": "Chicken Fiesta Burrito", "desc": "Grilled chicken, rice, black beans, pico de gallo, cheese", "price": 7.90, "rating": 4.4, "icon": "🌯" },
+  { "id": "br02", "category": "burrito", "name": "Steak & Cheese Burrito", "desc": "Seared steak, melted cheese, peppers, chipotle crema", "price": 9.10, "rating": 4.7, "icon": "🌯" },
+  { "id": "pz01", "category": "pizza", "name": "Margherita Pizza", "desc": "San Marzano tomato, fresh mozzarella, basil", "price": 11.00, "rating": 4.6, "icon": "🍕" },
+  { "id": "pz02", "category": "pizza", "name": "Pepperoni Supreme", "desc": "Double pepperoni, mozzarella, oregano, chili oil", "price": 12.50, "rating": 4.9, "icon": "🍕" },
+  { "id": "pz03", "category": "pizza", "name": "Veggie Garden Pizza", "desc": "Bell pepper, olives, red onion, mushroom, mozzarella", "price": 10.75, "rating": 4.3, "icon": "🍕" },
+  { "id": "dn01", "category": "donuts", "name": "Glazed Ring Donut", "desc": "Classic yeast donut, vanilla glaze", "price": 2.40, "rating": 4.5, "icon": "🍩" },
+  { "id": "dn02", "category": "donuts", "name": "Chocolate Sprinkle Donut", "desc": "Chocolate glaze, rainbow sprinkles", "price": 2.60, "rating": 4.7, "icon": "🍩" },
+  { "id": "ds01", "category": "desserts", "name": "Molten Chocolate Cake", "desc": "Warm chocolate cake, liquid center, vanilla ice cream", "price": 6.50, "rating": 4.9, "icon": "🍰" },
+  { "id": "ds02", "category": "desserts", "name": "New York Cheesecake", "desc": "Classic baked cheesecake, berry compote", "price": 6.00, "rating": 4.6, "icon": "🍰" },
+  { "id": "dr01", "category": "drinks", "name": "Fresh Lemonade", "desc": "Cold-pressed lemon, mint, soda water", "price": 3.20, "rating": 4.4, "icon": "🥤" },
+  { "id": "dr02", "category": "drinks", "name": "Iced Cold Brew", "desc": "Slow-steeped cold brew coffee over ice", "price": 3.80, "rating": 4.5, "icon": "☕" }
+]

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QuickBite — Log in</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page">
+
+  <main class="auth-card">
+    <section class="auth-form-side">
+      <div class="brand-mark">Quick<span>Bite</span></div>
+      <h1>Welcome back</h1>
+      <p class="auth-sub">Enter your email and password to order from your favorite stalls.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field" id="email-field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" />
+          <span class="field-error" id="email-error"></span>
+        </div>
+
+        <div class="field" id="password-field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" placeholder="••••••••" />
+          <span class="field-error" id="password-error"></span>
+        </div>
+
+        <div class="auth-actions">
+          <button type="submit" class="btn btn-primary" id="login-btn">Log in</button>
+          <button type="reset" class="btn btn-ghost" id="reset-btn">Reset</button>
+        </div>
+
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <aside class="auth-visual-side">
+      <div class="auth-emoji-row">🍔🍕🌯🍩</div>
+      <p class="auth-quote">
+        "Ordering here is faster than deciding what I want."
+        <cite>— a regular customer</cite>
+      </p>
+    </aside>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

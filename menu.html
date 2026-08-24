@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QuickBite — Menu</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <h1 class="brand-mark">Quick<span>Bite</span></h1>
+
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input type="search" id="search-input" placeholder="Search burgers, pizza, drinks…" aria-label="Search menu" />
+    </div>
+
+    <div class="header-pills">
+      <button class="pill-btn" id="offers-btn">🏷️ Offers</button>
+      <button class="pill-btn" id="cart-toggle" aria-haspopup="dialog">
+        🛒 Cart <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="pill-btn" id="address-btn">📍 Address</button>
+      <button class="pill-btn" id="logout-btn">Log out</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <nav class="side-nav" aria-label="Account navigation">
+      <button aria-current="true" data-panel="menu">🍽️ Menu</button>
+      <button data-panel="orders">🧾 Your Orders</button>
+      <button data-panel="wishlist">❤️ Wishlist</button>
+      <button data-panel="about">ℹ️ About</button>
+      <button data-panel="contact">✉️ Contact</button>
+    </nav>
+
+    <main class="main-panel">
+      <h2 id="panel-title">Today's Menu</h2>
+      <p id="panel-sub" style="color:var(--muted); margin:0;">Fresh picks from every stall, updated daily.</p>
+
+      <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filter by category">
+        <button class="tab-chip" data-category="all" aria-pressed="true">All</button>
+        <button class="tab-chip" data-category="burger" aria-pressed="false">Burger</button>
+        <button class="tab-chip" data-category="burrito" aria-pressed="false">Burrito</button>
+        <button class="tab-chip" data-category="pizza" aria-pressed="false">Pizza</button>
+        <button class="tab-chip" data-category="donuts" aria-pressed="false">Donuts</button>
+        <button class="tab-chip" data-category="desserts" aria-pressed="false">Desserts</button>
+        <button class="tab-chip" data-category="drinks" aria-pressed="false">Drinks</button>
+      </div>
+
+      <div class="item-grid" id="item-grid">
+        <p class="skeleton">Loading menu…</p>
+      </div>
+    </main>
+
+    <aside class="side-quick">
+      <h3>Browse Categories</h3>
+      <ul id="quick-categories"></ul>
+    </aside>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <section class="cart-drawer" id="cart-drawer" role="dialog" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your order</h2>
+      <button class="close-btn" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p style="color:var(--muted); font-size:0.88rem;">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;" id="checkout-btn" disabled>Checkout</button>
+    </div>
+  </section>
+
+  <!-- Checkout modal -->
+  <div class="modal-overlay" id="checkout-overlay">
+    <div class="modal-card">
+      <h2>Delivery details</h2>
+      <form id="checkout-form" novalidate>
+        <div class="field" id="name-field">
+          <label for="cust-name">Full name</label>
+          <input type="text" id="cust-name" placeholder="Jane Tan" />
+          <span class="field-error" id="name-error"></span>
+        </div>
+        <div class="field" id="phone-field">
+          <label for="cust-phone">Phone number</label>
+          <input type="tel" id="cust-phone" placeholder="+1 555 000 1234" />
+          <span class="field-error" id="phone-error"></span>
+        </div>
+        <div class="field" id="addr-field">
+          <label for="cust-addr">Delivery address</label>
+          <input type="text" id="cust-addr" placeholder="123 Market St, Apt 4B" />
+          <span class="field-error" id="addr-error"></span>
+        </div>
+        <div class="auth-actions">
+          <button type="submit" class="btn btn-primary" id="place-order-btn">Place order</button>
+          <button type="button" class="btn btn-ghost" id="checkout-cancel">Cancel</button>
+        </div>
+        <p class="auth-status" id="checkout-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
